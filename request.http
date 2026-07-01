@@ -3,3 +3,17 @@ GET http://localhost:8080/users
 
 ###
 GET http://localhost:8080/products
+
+###
+GET http://localhost:8080/products/103
+
+
+###8
+POST http://localhost:8080/products/product
+Content-Type: application/json
+
+{
+  "prodId": 103,
+  "prodName": "Laptop",
+  "price": 40000
+}
